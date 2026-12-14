@@ -266,3 +266,7 @@ tr.muted td, td .muted { color: var(--faint); }
   .wk-prevnext { grid-template-columns: minmax(0, 1fr); }
   .wk-next { grid-column: 1; text-align: left; }
 }
+
+/* Fish renders on the Fish page */
+img.fish-pic {display:block;width:100%;max-width:520px;height:auto;margin:8px 0 12px}
+img.fish-thumb {width:64px;height:auto;vertical-align:middle;margin-right:10px}
