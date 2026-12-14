@@ -123,6 +123,7 @@ tr.muted td, td .muted { color: var(--faint); }
 .callout-tip { border-left-color: var(--ok); } .callout-tip .callout-title { color: var(--ok); }
 .callout-warning { border-left-color: var(--warn); } .callout-warning .callout-title { color: var(--warn); }
 .callout-danger { border-left-color: var(--accent); } .callout-danger .callout-title { color: var(--accent-text); }
+.callout-next { border-left-color: var(--info); background: rgba(120, 170, 255, 0.06); } .callout-next .wk-outfits { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); } .callout-next .wk-outfits-neutral { grid-template-columns: minmax(0, 220px); }
 .callout-held { border-left-color: var(--held); background: rgba(200, 164, 255, 0.06); } .callout-held .callout-title { color: var(--held); }
 .callout-editor { border: 1px dashed var(--held); border-left-width: 3px; background: transparent; } .callout-editor .callout-title { color: var(--held); }
 
@@ -135,6 +136,18 @@ tr.muted td, td .muted { color: var(--faint); }
 .wk-icons { list-style: none; margin: 18px 0 22px !important; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .wk-icons li { margin: 0 !important; background: var(--bg-2); padding: 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 14px; }
 .wk-icons img { width: 56px; height: 56px; }
+
+/* ---------- Spawn outfits ---------- */
+.wk-body > .wk-outfits { max-width: none; }
+.wk-outfits { list-style: none; margin: 18px 0 22px !important; padding: 0 !important; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.wk-outfits li { margin: 0 !important; display: flex; flex-direction: column; font-size: 14px; line-height: 1.45; color: var(--dim); }
+.wk-outfits img { width: 100%; height: auto; border: 1px solid var(--line); margin-bottom: 10px; }
+.wk-outfits strong { color: var(--text); font-size: 16px; }
+.wk-outfits-neutral { grid-template-columns: minmax(0, 220px); }
+@media (max-width: 620px) {
+  .wk-outfits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wk-outfits-neutral { grid-template-columns: minmax(0, 220px); }
+}
 
 /* ---------- Page footer ---------- */
 .wk-page-foot { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); }
