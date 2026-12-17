@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Staying Alive · ReforgedZ Wiki</title>
-<meta name="description" content="The five survival rings, what drains each one, and what happens when one runs out.">
+<meta name="description" content="The five survival icons, what drains each one, and what happens when one runs out.">
 <link rel="canonical" href="https://reforgedz.net/wiki/mechanics/staying-alive/">
 <meta name="theme-color" content="#cc1f1f">
 <link rel="icon" href="/wiki/img/favicon.svg" type="image/svg+xml">
@@ -62,15 +62,33 @@
 <article class="wk-article">
     <p class="wk-crumb"><a href="/wiki/">Wiki</a> <span aria-hidden="true">›</span> <a href="/wiki/mechanics/">Gameplay Mechanics</a></p>
     <h1>Staying Alive</h1>
-    <p class="wk-lede">The five survival rings, what drains each one, and what happens when one runs out.</p>
+    <p class="wk-lede">The five survival icons, what drains each one, and what happens when one runs out.</p>
     <details class="wk-toc-mobile">
       <summary>On this page</summary>
-      <ul><li><a href="#the-rings">The rings</a></li><li><a href="#what-drains-each-bar">What drains each bar</a></li><li><a href="#when-a-bar-runs-out">When a bar runs out</a></li><li><a href="#getting-health-back">Getting health back</a></li><li><a href="#your-first-hour">Your first hour</a></li></ul>
+      <ul><li><a href="#reading-the-hud">Reading the HUD</a></li><li><a href="#what-drains-each-bar">What drains each bar</a></li><li><a href="#when-a-bar-runs-out">When a bar runs out</a></li><li><a href="#getting-health-back">Getting health back</a></li><li><a href="#your-first-hour">Your first hour</a></li></ul>
     </details>
     <div class="wk-body">
-<p>You spawn at 50% food and 50% water, and both start falling straight away. Water goes first: with nothing else going on it runs out in about 1 hour 40 minutes, so finding a drink is your first job.</p>
-<aside class="callout callout-next" role="note"><p class="callout-title">Coming in the next update</p>
+<p>You spawn with food and water at 50%. Find a drink first.</p>
+<h2 id="reading-the-hud">Reading the HUD</h2>
+<p>From left to right, the thermometer, apple, bottle, drop and heart show temperature, food, water, blood and overall health. Arrows above each icon show which way the value is moving. More arrows mean a faster change.</p>
+<p>Open your inventory for exact values and <strong>Active Conditions</strong>. Lungs mean a cough from <a href="/wiki/mechanics/sickness-and-medicine/">sickness</a>. Check the body diagram for injuries.</p>
+<p>Under <strong>Settings → Interface</strong>, set <strong>Show metabolism HUD</strong> and <strong>Show metabolism stats in inventory</strong> independently to <strong>Show</strong> or <strong>Hide</strong>.</p>
+<h2 id="what-drains-each-bar">What drains each bar</h2>
 <p><strong>Starting with half a bar, you have about 56 minutes of water and 90 minutes of food at rest.</strong> Every two minutes you lose 1.8 points of water and 1.12 of food before perks and weather. Sprinting costs another 1.2 points of water and 0.72 of food per minute.</p>
+<ul>
+<li><strong>Health</strong> drops from wounds, from an empty food or water bar, and from serious sickness.</li>
+<li><strong>Blood</strong> drops while you bleed. See <a href="/wiki/mechanics/wounds-and-bleeding/">Wounds and Bleeding</a>.</li>
+<li><strong>Temperature</strong> drops in cold air, rain, wind, water, at night and in wet clothes. See <a href="/wiki/mechanics/body-temperature/">Body Temperature</a>.</li>
+<li><strong>Food poisoning</strong> makes you vomit, and each time you lose food and water. See <a href="/wiki/mechanics/cooking-and-spoilage/">Cooking and Spoilage</a>.</li>
+</ul>
+<p>Your standing changes the clock. On the Hero path, food and water drain up to 20% slower. As a Bandit, they drain up to 30% faster.</p>
+<h2 id="when-a-bar-runs-out">When a bar runs out</h2>
+<h3 id="food-or-water-at-zero">Food or water at zero</h3>
+<p>Your character warns you on the way down, with a sound and a line on screen at 20%, 15%, 10%, 5% and 0%:</p>
+<ul>
+<li><em>I’m feeling hungry…</em> then <em>I need to eat soon…</em>, <em>I need to eat now…</em>, <em>I’m starving…</em> and <em>I’m dying of starvation…</em></li>
+<li><em>I’m feeling thirsty…</em> then <em>I need to drink something soon…</em>, <em>I need to drink something now…</em>, <em>I’m dehydrated…</em> and <em>I’m dying of dehydration…</em></li>
+</ul>
 <div class="tablewrap"><table>
 <thead>
 <tr>
@@ -99,78 +117,11 @@
 </table></div>
 <p>These estimates assume no other damage, healing or perks. <strong>At 25% health or less you can collapse.</strong> You still lose health while unconscious. When both bars are empty, drink first and eat straight afterward. A serving protects its own bar as soon as digestion starts.</p>
 <p>If a teammate collapses, use <a href="/wiki/mechanics/wounds-and-bleeding/#unconscious">Check pulse and injuries</a>. Read <a href="/wiki/mechanics/sickness-and-medicine/">Sickness and Medicine</a> if vomiting keeps emptying the bars.</p>
-</aside>
-<h2 id="the-rings">The rings</h2>
-<p>Five rings sit on the right of your screen. Each shows its value, and a <strong>+</strong> or <strong>-</strong> appears beside it when that value is moving quickly, such as while a meal is still going in.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Ring</th>
-<th>What it shows</th>
-<th>Warning colors</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Health</strong></td>
-<td>How hurt you are</td>
-<td>Orange at 45% or less, red at 20% or less</td>
-</tr>
-<tr>
-<td><strong>Food</strong></td>
-<td>How fed you are</td>
-<td>Orange at 45% or less, red at 20% or less</td>
-</tr>
-<tr>
-<td><strong>Water</strong></td>
-<td>How hydrated you are</td>
-<td>Orange at 45% or less, red at 20% or less</td>
-</tr>
-<tr>
-<td><strong>Temperature</strong></td>
-<td>Your body temperature in °C. 37 is normal.</td>
-<td>Blue at 35 °C or below, red at 39 °C or above</td>
-</tr>
-<tr>
-<td><strong>Blood</strong></td>
-<td>How much blood you have left</td>
-<td>Orange at 45% or less, red at 20% or less</td>
-</tr>
-</tbody>
-</table></div>
-<p>When you’ve stored warmth by a fire, the temperature ring shows <strong>++</strong> or <strong>+++</strong> instead of a trend. <a href="/wiki/mechanics/body-temperature/">Body Temperature</a> explains how to build that store.</p>
-<p>Your inventory screen shows the same stats, plus <strong>Sickness</strong>, which reads <em>HEALTHY</em> while you’re well. In Settings, under Interface, you can move the rings to the bottom right, hide them, or turn the inventory stats off.</p>
-<h3 id="status-icons">Status icons</h3>
-<p>Four icons appear only when they apply:</p>
-<ul>
-<li><strong>Bleeding</strong> pulses while you’re losing blood.</li>
-<li><strong>Broken bone</strong> shows when a limb is hurt badly enough to slow you down or throw off your aim.</li>
-<li><strong>Sickness</strong> shows once you’re 5% sick, well before it starts costing you health.</li>
-<li><strong>Antibiotic</strong> shows while a dose is working, and pulses in its last 30 seconds.</li>
-</ul>
-<h2 id="what-drains-each-bar">What drains each bar</h2>
-<ul>
-<li><strong>Food</strong> drops 0.7% every 2 minutes, so a full bar lasts about 4 hours 45 minutes. Sprinting burns about 0.7% more every minute.</li>
-<li><strong>Water</strong> drops 1% every 2 minutes, so a full bar lasts 3 hours 20 minutes. Sprinting burns 1.2% more every minute, which can empty a full bar in about an hour of running.</li>
-<li><strong>Health</strong> drops from wounds, from an empty food or water bar, and from serious sickness.</li>
-<li><strong>Blood</strong> drops while you bleed. See <a href="/wiki/mechanics/wounds-and-bleeding/">Wounds and Bleeding</a>.</li>
-<li><strong>Temperature</strong> drops in cold air, rain, wind, water, at night and in wet clothes. See <a href="/wiki/mechanics/body-temperature/">Body Temperature</a>.</li>
-<li><strong>Food poisoning</strong> makes you vomit, and each time you lose food and water. See <a href="/wiki/mechanics/cooking-and-spoilage/">Cooking and Spoilage</a>.</li>
-</ul>
-<p>Your standing changes the clock. On the Hero path, food and water drain up to 20% slower. As a Bandit, they drain up to 30% faster.</p>
-<h2 id="when-a-bar-runs-out">When a bar runs out</h2>
-<h3 id="food-or-water-at-zero">Food or water at zero</h3>
-<p>Your character warns you on the way down, with a sound and a line on screen at 20%, 15%, 10%, 5% and 0%:</p>
-<ul>
-<li><em>I’m feeling hungry…</em> then <em>I need to eat soon…</em>, <em>I need to eat now…</em>, <em>I’m starving…</em> and <em>I’m dying of starvation…</em></li>
-<li><em>I’m feeling thirsty…</em> then <em>I need to drink something soon…</em>, <em>I need to drink something now…</em>, <em>I’m dehydrated…</em> and <em>I’m dying of dehydration…</em></li>
-</ul>
-<p>At zero you lose health every 2 seconds, and a distress sound repeats about once a minute. It stops the moment the empty bar climbs above zero, so any food or drink buys you time. Hero perks cut this damage by up to 30%.</p>
 <h3 id="temperature-too-low">Temperature too low</h3>
 <p>Cold never takes health directly. It works through sickness:</p>
 <ol>
-<li>Below 32 °C, an exposure clock starts. After 25 minutes you begin to get sick. If your clothes are also wet, the clock runs twice as fast.</li>
-<li>Sickness builds slowly. At 50% sickness, your coughs start costing health and stamina.</li>
+<li>Below 32 °C, sickness can start after 12 minutes, or six minutes in wet clothes.</li>
+<li>At 50% sickness, you lose health every five seconds unless an antibiotic is working or you are in a safe zone.</li>
 <li>Standing under a roof, sitting in a closed vehicle or being in a safe zone stops sickness from building.</li>
 </ol>
 <p><a href="/wiki/mechanics/sickness-and-medicine/">Sickness and Medicine</a> covers the cure. <a href="/wiki/mechanics/body-temperature/">Body Temperature</a> covers how to warm up.</p>
@@ -190,7 +141,7 @@
 <li><strong>Find food you can open.</strong> Canned food needs a tin opener or a bayonet.</li>
 <li><strong>Stay dry.</strong> Wet clothes stop keeping you warm.</li>
 <li><strong>Cook meat and fish</strong> before you eat them.</li>
-<li><strong>Watch the icons.</strong> A bleeding icon matters more than any ring.</li>
+<li><strong>Stop bleeding first.</strong> Check your blood level after you bandage the wound.</li>
 </ol>
 <p><strong>Next:</strong> <a href="/wiki/mechanics/food-and-water/">Food and Water</a> · <a href="/wiki/mechanics/body-temperature/">Body Temperature</a> · <a href="/wiki/mechanics/sickness-and-medicine/">Sickness and Medicine</a> · <a href="/wiki/start/how-you-die/">How You Die</a></p>
 
@@ -206,7 +157,7 @@
 </main>
 <nav class="wk-toc" aria-label="On this page">
     <p class="wk-toc-title">On this page</p>
-    <ul><li><a href="#the-rings">The rings</a></li><li><a href="#what-drains-each-bar">What drains each bar</a></li><li><a href="#when-a-bar-runs-out">When a bar runs out</a></li><li><a href="#getting-health-back">Getting health back</a></li><li><a href="#your-first-hour">Your first hour</a></li></ul>
+    <ul><li><a href="#reading-the-hud">Reading the HUD</a></li><li><a href="#what-drains-each-bar">What drains each bar</a></li><li><a href="#when-a-bar-runs-out">When a bar runs out</a></li><li><a href="#getting-health-back">Getting health back</a></li><li><a href="#your-first-hour">Your first hour</a></li></ul>
   </nav>
 </div>
 <div class="wk-search" id="wk-search" hidden>

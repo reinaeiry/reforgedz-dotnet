@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sickness and Medicine · ReforgedZ Wiki</title>
-<meta name="description" content="What makes you sick, how the coughing kills you, and how to cure it with antibiotics without overdosing.">
+<meta name="description" content="Read the cough icon, treat dirty wounds and food poisoning, and avoid a pill overdose.">
 <link rel="canonical" href="https://reforgedz.net/wiki/mechanics/sickness-and-medicine/">
 <meta name="theme-color" content="#cc1f1f">
 <link rel="icon" href="/wiki/img/favicon.svg" type="image/svg+xml">
@@ -62,44 +62,65 @@
 <article class="wk-article">
     <p class="wk-crumb"><a href="/wiki/">Wiki</a> <span aria-hidden="true">›</span> <a href="/wiki/mechanics/">Gameplay Mechanics</a></p>
     <h1>Sickness and Medicine</h1>
-    <p class="wk-lede">What makes you sick, how the coughing kills you, and how to cure it with antibiotics without overdosing.</p>
+    <p class="wk-lede">Read the cough icon, treat dirty wounds and food poisoning, and avoid a pill overdose.</p>
     <details class="wk-toc-mobile">
       <summary>On this page</summary>
-      <ul><li><a href="#what-makes-you-sick">What makes you sick</a></li><li><a href="#immunity">Immunity</a></li><li><a href="#symptoms">Symptoms</a></li><li><a href="#antibiotics">Antibiotics</a></li><li><a href="#getting-better-without-pills">Getting better without pills</a></li><li><a href="#food-poisoning-is-different">Food poisoning is different</a></li><li><a href="#toxic-gas-is-different">Toxic gas is different</a></li><li><a href="#medicine-skill">Medicine skill</a></li><li><a href="#what-doesn-t-cure-sickness">What doesn’t cure sickness</a></li></ul>
+      <ul><li><a href="#what-makes-you-sick">What makes you sick</a></li><li><a href="#immunity">Immunity</a></li><li><a href="#symptoms">Symptoms</a></li><li><a href="#which-medicine-to-use">Which medicine to use</a></li><li><a href="#antibiotics">Antibiotics</a></li><li><a href="#getting-better-without-pills">Getting better without pills</a></li><li><a href="#food-poisoning-is-different">Food poisoning is different</a></li><li><a href="#toxic-gas-is-different">Toxic gas is different</a></li><li><a href="#medicine-skill">Medicine skill</a></li><li><a href="#what-doesn-t-cure-sickness">What doesn’t cure sickness</a></li></ul>
     </details>
     <div class="wk-body">
-<p>Sickness is a meter from 0 to 100% that builds while you’re too cold, too hot or dirty. Past 50%, every cough costs you health. Antibiotics clear it fast, and your own body clears it more slowly once you’re warm and fed.</p>
+<p><strong>Open your inventory and check Active Conditions.</strong> The lungs mean a cough. The percentage beside it measures sickness. Your chest has its own injury bar. An upward arrow over the lungs means sickness is getting worse.</p>
+<h2 id="what-makes-you-sick">What makes you sick</h2>
+<ul>
+<li><strong>Exposure.</strong> Below 32 °C or above 40 °C, sickness can start after 12 minutes. Wet clothes in the cold cut that to six minutes.</li>
+<li><strong>Eating with bloody hands.</strong> Butchering and melee fights leave blood on your hands. Eat like that and there’s a 35% chance you gain 8% sickness, 15 to 45 minutes later, long after you’ve forgotten the meal. Wash at a well or walk into water before you eat.</li>
+<li><strong>Zombie hits.</strong> A solid hit from a zombie has a 1 in 10 chance to add 8% sickness.</li>
+</ul>
+<h3 id="what-stops-it-building">What stops it building</h3>
+<ul>
+<li><strong>A roof or a closed vehicle.</strong> Sickness can’t build while you’re under a roof or sitting in a closed vehicle, even if you’re freezing.</li>
+<li><strong>Safe zones.</strong> In a <a href="/wiki/locations/the-safezone/">safe zone</a>, sickness stops building and illness damage pauses.</li>
+</ul>
+<h2 id="immunity">Immunity</h2>
+<p>Your immunity is the average of five things: Food, Water, Health, Blood, and how close your body temperature is to 37 °C. It changes how fast everything happens.</p>
 <div class="tablewrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Poor shape</th>
+<th>Average</th>
+<th>Fed, warm and unhurt</th>
+</tr>
+</thead>
 <tbody>
 <tr>
-<td><strong>Where you see it</strong></td>
-<td>A sickness icon at the bottom left from 5%. Your inventory shows the exact number, or HEALTHY.</td>
+<td><strong>How fast sickness builds</strong></td>
+<td>1.6×</td>
+<td>1×</td>
+<td>0.4×</td>
 </tr>
 <tr>
-<td><strong>When it hurts</strong></td>
-<td>From 50%: each cough costs health and you lose stamina</td>
+<td><strong>How strong a dose is</strong></td>
+<td>0.8×</td>
+<td>1×</td>
+<td>1.2×</td>
 </tr>
 <tr>
-<td><strong>Cure</strong></td>
-<td>Amoxicillin or Cephalexin, or rest somewhere warm</td>
-</tr>
-<tr>
-<td><strong>Overdose</strong></td>
-<td>Too many doses too close together. You vomit away 50 points each of Food and Water.</td>
+<td><strong>How fast you recover without pills</strong></td>
+<td>0.25×</td>
+<td>1.1×</td>
+<td>2×</td>
 </tr>
 </tbody>
 </table></div>
-<aside class="callout callout-next" role="note"><p class="callout-title">Coming in the next update</p>
-<p><strong>Open your inventory and check Active Conditions.</strong> The lungs mean a cough. The percentage beside it measures sickness. Your chest has its own injury bar. An upward arrow over the lungs means sickness is getting worse.</p>
+<p>Below 40% immunity the 12-minute exposure clock also runs 1.5× faster.</p>
+<h2 id="symptoms">Symptoms</h2>
 <ul>
 <li><strong>At 5%</strong>, you start coughing. The lungs stay visible between coughs.</li>
 <li><strong>From 50%</strong>, untreated sickness drains health every five seconds outside safe zones. Quiet spells still hurt. At 50% you lose 1.5 health per minute. At 100% you lose 6 per minute. An active antibiotic pauses that damage unless you overload.</li>
 <li><strong>Above 65%</strong>, a faint olive tint comes and goes. Food poisoning can cause the same nausea even with no cough. A stronger wave warns you before you vomit.</li>
 <li><strong>At 85% or higher</strong>, you can pass out if health reaches 35% or less. Untreated illness can kill you while you are down. See <a href="/wiki/mechanics/wounds-and-bleeding/#unconscious">helping an unconscious teammate</a>.</li>
 </ul>
-<p><strong>If you are vomiting</strong>, check for food poisoning and pill overload. Vomiting from bad food can empty both bars. Charcoal stops food poisoning. Drinking contaminated water causes extra thirst for three minutes. Replace the lost water with clean drinks.</p>
-<p><strong>If a wound is dirty</strong>, clean it or bandage that part of the body within three minutes. Once infected, it can take ten minutes to clear. An active antibiotic cuts a fresh infection to about two minutes.</p>
-<p><strong>To recover without pills</strong>, get dry, stop bleeding and stand still for 20 seconds. Stay between 36 and 38 °C with food and water at least half full. Look for the 25% rest bonus. Severe sickness slows unaided recovery when you are away from rest.</p>
+<h2 id="which-medicine-to-use">Which medicine to use</h2>
 <div class="tablewrap"><table>
 <thead>
 <tr>
@@ -151,76 +172,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Check before taking another tablet.</strong> Charcoal, vitamins and antibiotics share a pill load. Overload cancels the antibiotic and vitamin effects and costs up to 50 points each of food and water. You can spend a charge even when it won’t help.</p>
-</aside>
-<h2 id="what-makes-you-sick">What makes you sick</h2>
-<ul>
-<li><strong>Being too cold or too hot.</strong> Sickness starts once your body temperature has stayed below 32 °C or above 40 °C for 25 minutes. Cold and wet together runs that clock twice as fast. Once it starts, an otherwise healthy player needs about another 100 minutes of exposure to reach 50%, and a player in poor shape about 40 minutes. Get back to a safe temperature and the 25-minute clock winds back twice as fast as it filled. See <a href="/wiki/mechanics/body-temperature/">Body Temperature</a>.</li>
-<li><strong>Eating with bloody hands.</strong> Butchering and melee fights leave blood on your hands. Eat like that and there’s a 35% chance you gain 8% sickness, 15 to 45 minutes later, long after you’ve forgotten the meal. Wash at a well or walk into water before you eat.</li>
-<li><strong>Zombie hits.</strong> A solid hit from a zombie has a 1 in 10 chance to add 8% sickness.</li>
-</ul>
-<h3 id="what-stops-it-building">What stops it building</h3>
-<ul>
-<li><strong>A roof or a closed vehicle.</strong> Sickness can’t build while you’re under a roof or sitting in a closed vehicle, even if you’re freezing.</li>
-<li><strong>The safe zone.</strong> Inside a <a href="/wiki/locations/the-safezone/">safe zone</a> sickness never builds, coughs cost no health and you lose no stamina. Antibiotics still work there.</li>
-</ul>
-<h2 id="immunity">Immunity</h2>
-<p>Your immunity is the average of five things: Food, Water, Health, Blood, and how close your body temperature is to 37 °C. It changes how fast everything happens.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th></th>
-<th>Poor shape</th>
-<th>Average</th>
-<th>Fed, warm and unhurt</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>How fast sickness builds</strong></td>
-<td>1.6×</td>
-<td>1×</td>
-<td>0.4×</td>
-</tr>
-<tr>
-<td><strong>How strong a dose is</strong></td>
-<td>0.8×</td>
-<td>1×</td>
-<td>1.2×</td>
-</tr>
-<tr>
-<td><strong>How fast you recover without pills</strong></td>
-<td>0.25×</td>
-<td>1.1×</td>
-<td>2×</td>
-</tr>
-</tbody>
-</table></div>
-<p>Below 40% immunity the 25-minute exposure clock also runs 1.5× faster.</p>
-<h2 id="symptoms">Symptoms</h2>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Sickness</th>
-<th>What happens</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>5%</strong></td>
-<td>The icon appears. Faint coughs, minutes apart.</td>
-</tr>
-<tr>
-<td><strong>50%</strong></td>
-<td>Panic breathing starts. Every cough now costs health, and you keep losing stamina.</td>
-</tr>
-<tr>
-<td><strong>100%</strong></td>
-<td>Coughing every 6 seconds or so. Left alone, it kills you.</td>
-</tr>
-</tbody>
-</table></div>
-<p>While an antibiotic dose is working you keep coughing, but the coughs cost no health or stamina.</p>
+<p><strong>If a wound is dirty</strong>, clean it or bandage that part of the body within three minutes. Once infected, it can take ten minutes to clear. An active antibiotic cuts a fresh infection to about two minutes.</p>
 <h2 id="antibiotics">Antibiotics</h2>
 <div class="tablewrap"><table>
 <thead>
@@ -254,49 +206,20 @@
 <li><strong>Find them</strong> in medical and military buildings in Tier 2 and Tier 3 areas. See <a href="/wiki/mechanics/how-looting-works/">How Looting Works</a>.</li>
 </ul>
 <h3 id="overdose">Overdose</h3>
-<p>Every dose adds to a drug load that your body clears at a steady rate. One Amoxicillin dose takes about 3 minutes to clear, and one Cephalexin dose counts as 2.2 Amoxicillin doses. Take a dose that pushes the load to four Amoxicillin doses’ worth and you overdose.</p>
+<p><strong>Check before taking another tablet.</strong> Charcoal, vitamins and antibiotics share a pill load. Overload cancels the antibiotic and vitamin effects and costs up to 50 points each of food and water. You can spend a charge even when it won’t help.</p>
 <ul>
 <li><strong>Two Cephalexin</strong> within about a minute of each other is an overdose.</li>
 <li><strong>Five Amoxicillin</strong> inside 3 minutes is an overdose.</li>
-<li><strong>Space your doses</strong> 3 minutes apart for Amoxicillin, or 7 minutes for Cephalexin, and the load never builds.</li>
 </ul>
-<p><strong>What an overdose does.</strong> The screen flashes. About 5 seconds later you drop to a crouch and vomit. Food and Water each drop by 50 points, and every dose you had working is gone. The drug load goes back to zero, so you can start again straight away, on an emptier stomach.</p>
+<p>If you have no other pills in your system, allow about three minutes for one Amoxicillin dose to clear from the pill load or seven minutes for Cephalexin. The treatment keeps working after the load clears.</p>
 <h2 id="getting-better-without-pills">Getting better without pills</h2>
-<p>Once your temperature is back in the safe range, or you’re under a roof or in the safe zone, sickness drains away on its own while no dose is working.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Your shape</th>
-<th>Time to clear 50% sickness</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Fed, warm and unhurt</strong></td>
-<td>About 8 minutes</td>
-</tr>
-<tr>
-<td><strong>Average</strong></td>
-<td>About 15 minutes</td>
-</tr>
-<tr>
-<td><strong>Poor</strong></td>
-<td>Over an hour</td>
-</tr>
-</tbody>
-</table></div>
+<p><strong>To recover without pills</strong>, get dry, stop bleeding and stand still for 20 seconds. Stay between 36 and 38 °C with food and water at least half full. Look for the 25% rest bonus. Severe sickness slows unaided recovery when you are away from rest.</p>
 <aside class="callout callout-warning" role="note"><p class="callout-title">Warning</p>
-<p>Above 50%, the coughs keep hurting you while you wait it out. Only a working antibiotic or the safe zone stops that. If you’re past halfway, take a pill.</p>
+<p>At 50% sickness or higher, you can lose health while resting. Take an antibiotic or reach a safe zone to stop the damage.</p>
 </aside>
 <h2 id="food-poisoning-is-different">Food poisoning is different</h2>
-<p>Raw or undercooked food can give you food poisoning (see <a href="/wiki/mechanics/cooking-and-spoilage/">Cooking and Spoilage</a>). It doesn’t use the sickness meter, and antibiotics do nothing for it.</p>
-<ul>
-<li>It starts a few minutes after the meal, not straight away.</li>
-<li>You vomit every 1 to 2 minutes. Each time costs 8 points of Food and 12 of Water.</li>
-<li>It never drains either bar below 5%, so it won’t starve you to death by itself.</li>
-<li>It wears off on its own after 15 to 25 minutes.</li>
-<li>Eating more bad food while you’re poisoned doesn’t make it worse.</li>
-</ul>
+<p>Raw or undercooked food can cause vomiting after a delay of 2 to 7 minutes. Without treatment, a bout lasts 15 to 25 minutes. See <a href="/wiki/mechanics/cooking-and-spoilage/">Cooking and Spoilage</a>.</p>
+<p><strong>If you are vomiting</strong>, check for food poisoning and pill overload. Vomiting from bad food can empty both bars. Charcoal stops food poisoning. Drinking contaminated water causes extra thirst for three minutes. Replace the lost water with clean drinks.</p>
 <h2 id="toxic-gas-is-different">Toxic gas is different</h2>
 <p>Standing inside the toxic zone poisons you every second. Only a full hazmat set, both the head and the body, keeps it out.</p>
 <ul>
@@ -325,7 +248,7 @@
 </main>
 <nav class="wk-toc" aria-label="On this page">
     <p class="wk-toc-title">On this page</p>
-    <ul><li><a href="#what-makes-you-sick">What makes you sick</a></li><li><a href="#immunity">Immunity</a></li><li><a href="#symptoms">Symptoms</a></li><li><a href="#antibiotics">Antibiotics</a></li><li><a href="#getting-better-without-pills">Getting better without pills</a></li><li><a href="#food-poisoning-is-different">Food poisoning is different</a></li><li><a href="#toxic-gas-is-different">Toxic gas is different</a></li><li><a href="#medicine-skill">Medicine skill</a></li><li><a href="#what-doesn-t-cure-sickness">What doesn’t cure sickness</a></li></ul>
+    <ul><li><a href="#what-makes-you-sick">What makes you sick</a></li><li><a href="#immunity">Immunity</a></li><li><a href="#symptoms">Symptoms</a></li><li><a href="#which-medicine-to-use">Which medicine to use</a></li><li><a href="#antibiotics">Antibiotics</a></li><li><a href="#getting-better-without-pills">Getting better without pills</a></li><li><a href="#food-poisoning-is-different">Food poisoning is different</a></li><li><a href="#toxic-gas-is-different">Toxic gas is different</a></li><li><a href="#medicine-skill">Medicine skill</a></li><li><a href="#what-doesn-t-cure-sickness">What doesn’t cure sickness</a></li></ul>
   </nav>
 </div>
 <div class="wk-search" id="wk-search" hidden>
